@@ -2,5 +2,4 @@
 __pycache__/
 .ipynb_checkpoints/
 data/*.csv
-models/*.joblib
 .DS_Store
